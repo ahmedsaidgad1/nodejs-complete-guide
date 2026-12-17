@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-complete-guide",
+  "version": "1.0.0",
+  "description": "complete nodejs guide ",
+  "homepage": "https://github.com/ahmedsaidgad1/nodejs-complete-guide#readme",
+  "bugs": {
+    "url": "https://github.com/ahmedsaidgad1/nodejs-complete-guide/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmedsaidgad1/nodejs-complete-guide.git"
+  },
+  "license": "ISC",
+  "author": "Ahmed gad",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js",
+    "start-server": "node main.js"
+  }
+}
